@@ -1,5 +1,4 @@
 // 1. Some todos os números de um array.
-const dummyNumbers = [1, 2, 3, 4, 5];
 const initialValue = 0;
 const sumNumbers = dummyNumbers.reduce(
    (acumulator, currentValue) => acumulator + currentValue,
@@ -14,21 +13,6 @@ const multipleNumbers = dummyNumbers.reduce(
 );
 
 // 3. Conte quantas vezes um nome aparece em um array.
-const dummyNames = [
-   'Lucas',
-   'Marcos',
-   'Marcos',
-   'Ana',
-   'Bianca',
-   'Bianca',
-   'Bianca',
-   'Pedro',
-   'Ana',
-   'Ana',
-   'Ana',
-   'Ana',
-   'Ana',
-];
 
 const repeatedName = dummyNames.reduce((accumulator, currentName) => {
    accumulator[currentName] = (accumulator[currentName] || 0) + 1;
@@ -44,18 +28,6 @@ const concatString = words.reduce((acc, word) => {
 // console.log(concatString.trim());
 
 // 5. A partir de um array de objetos `{ categoria, valor }`, retorne o total por categoria
-const dummyData = [
-   { categoria: 'Alimentação', valor: 120.5 },
-   { categoria: 'Transporte', valor: 45.0 },
-   { categoria: 'Saúde', valor: 89.9 },
-   { categoria: 'Lazer', valor: 200.0 },
-   { categoria: 'Educação', valor: 150.75 },
-   { categoria: 'Alimentação', valor: 60.3 },
-   { categoria: 'Transporte', valor: 30.2 },
-   { categoria: 'Saúde', valor: 75.0 },
-   { categoria: 'Lazer', valor: 99.99 },
-   { categoria: 'Educação', valor: 120.0 },
-];
 
 const totalPerCategory = dummyData.reduce((acc, value) => {
    // procura índice do objeto com a mesma categoria

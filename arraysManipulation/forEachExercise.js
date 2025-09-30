@@ -13,18 +13,6 @@ const randomNumbers = Array.from(
 // );
 
 // 3. Para cada nome de um array, exiba "Bem-vindo, [nome]".
-const randomNames = [
-   'Lucas',
-   'Marina',
-   'Felipe',
-   'Ana',
-   'Roberto',
-   'Camila',
-   'Diego',
-   'Isabela',
-   'Rafael',
-   'Bruna',
-];
 
 // randomNames.forEach((name) => console.log(`Bem vindo, ${name}`));
 
@@ -35,7 +23,6 @@ randomNumbers.forEach((number) => (totalNumbers += number));
 // console.log(totalNumbers);
 
 // 5. Crie um novo array com o dobro de cada número (sem usar `map`).
-const randomNumbers1 = [42, 7, 88, 13, 56, 91, 24, 63, 5, 77];
 
 const arr2 = [];
 randomNumbers1.forEach((number) => arr2.push(number * 2));
