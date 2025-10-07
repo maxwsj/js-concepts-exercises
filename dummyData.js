@@ -1,3 +1,32 @@
+export const cpf = '32344233233';
+
+export const email = 'teste@gmail.com';
+
+export const javascript = 'JavaScript';
+
+export const images = [
+   'img_sunset.jpg',
+   'img_mountains.png',
+   'photo_beach.jpg',
+   'img_forest.jpeg',
+   'avatar_user.png',
+   'img_cityscape.jpg',
+   'landscape_nature.png',
+   'img_ocean.jpeg',
+   'profile_pic.jpg',
+];
+
+export const urls = [
+   'http://example.com',
+   'https://mysite.org',
+   'http://test.io',
+   'https://demo.com',
+   'http://website.net',
+   'https://randomsite.com',
+   'http://myblog.org',
+   'https://coolpage.io',
+];
+
 export const personNames = [
    'Lucas',
    'Marina',
@@ -12,6 +41,22 @@ export const personNames = [
    'Rafaele',
    'Rafael',
    'Ezequiel',
+   'Anderson',
+];
+export const personNamesWithSpace = [
+   'Lucas ',
+   'Marina   ',
+   ' Felipe',
+   '   Zenifer',
+   'Ana',
+   '   Roberto',
+   'Camila  ',
+   'Jessica       ',
+   'Diego            ',
+   'Isabelaaa ',
+   'Rafaele   ',
+   'Rafael',
+   'Ezequiel    ',
 ];
 
 export const randomNumbersGenerator = Array.from(
@@ -42,7 +87,7 @@ export const users = [
    { name: 'Mateus', active: true },
    { name: 'Gabriel', active: true },
    { name: 'Rafael', active: true },
-   { name: 'João', active: true },
+   { name: 'João', act: true },
    { name: 'Pedro', active: true },
    { name: 'Gustavo', active: true },
    { name: 'Felipe', active: true },
@@ -125,4 +170,17 @@ export const productsStock = [
    { name: 'Printer', stock: 8 },
    { name: 'Desk Lamp', stock: 18 },
    { name: 'Chair', stock: 10 },
+];
+
+export const productsList = [
+   { name: 'PRD-Laptop', stock: 12 },
+   { name: 'PRD-Mouse', stock: 50 },
+   { name: 'PRD-Keyboard', stock: 30 },
+   { name: 'PRD-Monitor', stock: 15 },
+   { name: 'DRS-Headphones', stock: 25 },
+   { name: 'DRS-USB Cable', stock: 0 },
+   { name: 'DRS-Webcam', stock: 20 },
+   { name: 'WER-Printer', stock: 8 },
+   { name: 'WER-Desk Lamp', stock: 18 },
+   { name: 'WER-Chair', stock: 10 },
 ];
